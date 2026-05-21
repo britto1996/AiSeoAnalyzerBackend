@@ -2,3 +2,6 @@
 /dist
 /.env
 /package-lock.json
+/src/config/db.js
+/src/index.js
+/src/server.js
