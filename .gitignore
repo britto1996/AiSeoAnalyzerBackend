@@ -5,3 +5,7 @@
 /src/config/db.js
 /src/index.js
 /src/server.js
+/src/routes/authRoute.js
+/src/controllers/authController.js
+/src/middleware/auth.js
+/src/config/models/User.js
